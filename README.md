@@ -17,8 +17,6 @@ Hey There!
 
 ![](https://komarev.com/ghpvc/?username=vedant3436&color=blueviolet&style=for-the-badge&label=Visitors)
 ##
-![](https://github.com/vedant3436/vedant3436/blob/main/un.gif)
-##
 ```
 Currently making projects in Django and learning more about it
 ```
